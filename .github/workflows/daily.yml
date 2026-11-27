@@ -1,7 +1,6 @@
 name: Qoder Daily
 # [停用 2026-11-27] 上游已取消免费用户每日签到积分，工作流已手动禁用（disabled_manually）。恢复：gh api -X PUT repos/gxtgxtgxtgxt/Qoder-Daily/actions/workflows/409391770/enable
 
-
 on:
   # 上游仓库默认不跑定时，避免空跑。
   # fork 后想启用定时：把下面两行取消注释（cron 用 UTC，北京时间 = UTC+8）。
